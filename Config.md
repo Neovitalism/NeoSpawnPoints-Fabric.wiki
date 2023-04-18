@@ -14,7 +14,6 @@ Force-Spawn-On-Join: false
 
 Lang:
 # Remove any key or set any message to "" to disable that message.
-
   Prefix: '&#696969[&#9632faN&#9831efe&#9a30e4o&#9b2ed9S&#9d2dcep&#9f2cc3a&#a12bb8w&#a229adn&#a428a2P&#a62797o&#a8268ci&#a92481n&#ab2376t&#ad226bs&#696969]&f '
   Invalid-Spawn-Point: "&c'&4{input}&c' is not a valid spawn! Try using one from tab complete."
   Invalid-Player: "&c'&4{input}&c' is not a valid player. Make sure they're online!"
